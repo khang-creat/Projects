@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|c:\\code\\webapplication1\\views\\nhasanxuat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|solutionrelative:views\\nhasanxuat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|c:\\code\\webapplication1\\controllers\\nhasanxuatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|solutionrelative:controllers\\nhasanxuatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|c:\\code\\webapplication1\\models\\chitietphieugiaohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|solutionrelative:models\\chitietphieugiaohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|c:\\code\\webapplication1\\models\\chitietphieudathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|solutionrelative:models\\chitietphieudathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|c:\\code\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|c:\\code\\webapplication1\\models\\qlbhcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42308632-D400-4491-823F-4B31225BBA57}|WebApplication1.csproj|solutionrelative:models\\qlbhcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\code\\WebApplication1\\Views\\NhaSanXuat\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\NhaSanXuat\\Index.cshtml",
+              "ToolTip": "C:\\code\\WebApplication1\\Views\\NhaSanXuat\\Index.cshtml",
+              "RelativeToolTip": "Views\\NhaSanXuat\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-16T08:27:03.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NhaSanXuatController.cs",
+              "DocumentMoniker": "C:\\code\\WebApplication1\\Controllers\\NhaSanXuatController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NhaSanXuatController.cs",
+              "ToolTip": "C:\\code\\WebApplication1\\Controllers\\NhaSanXuatController.cs",
+              "RelativeToolTip": "Controllers\\NhaSanXuatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:26:51.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Chitietphieugiaohang.cs",
+              "DocumentMoniker": "C:\\code\\WebApplication1\\Models\\Chitietphieugiaohang.cs",
+              "RelativeDocumentMoniker": "Models\\Chitietphieugiaohang.cs",
+              "ToolTip": "C:\\code\\WebApplication1\\Models\\Chitietphieugiaohang.cs",
+              "RelativeToolTip": "Models\\Chitietphieugiaohang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:26:21.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Chitietphieudathang.cs",
+              "DocumentMoniker": "C:\\code\\WebApplication1\\Models\\Chitietphieudathang.cs",
+              "RelativeDocumentMoniker": "Models\\Chitietphieudathang.cs",
+              "ToolTip": "C:\\code\\WebApplication1\\Models\\Chitietphieudathang.cs",
+              "RelativeToolTip": "Models\\Chitietphieudathang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:26:20.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QLBHContext.cs",
+              "DocumentMoniker": "C:\\code\\WebApplication1\\Models\\QLBHContext.cs",
+              "RelativeDocumentMoniker": "Models\\QLBHContext.cs",
+              "ToolTip": "C:\\code\\WebApplication1\\Models\\QLBHContext.cs",
+              "RelativeToolTip": "Models\\QLBHContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:26:05.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\code\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\code\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T08:18:02.4Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

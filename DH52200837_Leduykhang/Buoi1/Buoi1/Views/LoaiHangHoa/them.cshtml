@@ -1,0 +1,23 @@
+﻿@{
+	Layout = null;
+}
+<form action="them" method="post">
+	<div class="form-horizontal">
+		<h2>Thêm nhà sản xuất</h2>
+		<div class="form-group">
+			@*name trùng với tên field được binding*@
+			<b>Mã Loại</b><br />
+			<input name="MaLoai" type="text" value="" maxlength="50" /><br /><br />
+		</div>
+		<div class="form-group">
+			<b>Tên Loại</b><br />
+			<input name="TenLoai" type="text" value="" maxlength="50" /><br /><br />
+		</div>
+		<div class="form-group">
+			<input type="submit" value="Save" /><br /><br />
+		</div>
+		<div>
+			<a href="@Url.Action("Index")">Quay lại</a>
+		</div>
+	</div>
+</form>

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\LeDuyKhang_DH52200837_107.props" />
+</Project>

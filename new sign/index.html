@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login / Signup Animation</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="container active" id="auth">
+      <aside class="plate">
+        <div class="animation" style="--i:0">
+          <h1>WELCOME!</h1>
+          <p>Rất vui được gặp bạn ở đây. Nếu cần hỗ trợ, cứ nhắn — mình luôn sẵn sàng.</p>
+        </div>
+      </aside>
+
+      <section class="right">
+        <div class="form-box animation" style="--i:1" id="formBox" data-mode="register">
+
+          <!-- Register -->
+          <div class="register-panel">
+            <h2 class="title">Register</h2>
+            <form class="form" autocomplete="off">
+              <label class="input animation" style="--i:1">
+                <input type="text" placeholder="Username" required>
+                <i class="fa-regular fa-user"></i>
+              </label>
+              <label class="input animation" style="--i:2">
+                <input type="email" placeholder="Email" required>
+                <i class="fa-regular fa-envelope"></i>
+              </label>
+              <label class="input animation" style="--i:3">
+                <input type="password" placeholder="Password" required>
+                <i class="fa-solid fa-lock"></i>
+              </label>
+              <div class="submit animation" style="--i:4">
+                <button class="btn" type="submit">Register</button>
+              </div>
+              <p class="helper animation" style="--i:5">Đã có tài khoản? <a href="#" id="toSignin">Sign in</a></p>
+            </form>
+          </div>
+
+          <!-- Sign in -->
+          <div class="signin-panel">
+            <h2 class="title">Sign In</h2>
+            <form class="form" autocomplete="off">
+              <label class="input animation-rev" style="--i:1">
+                <input type="text" placeholder="Username or Email" required>
+                <i class="fa-regular fa-user"></i>
+              </label>
+              <label class="input animation-rev" style="--i:2">
+                <input type="password" placeholder="Password" required>
+                <i class="fa-solid fa-lock"></i>
+              </label>
+              <div class="submit animation-rev" style="--i:3">
+                <button class="btn" type="submit">Login</button>
+              </div>
+              <p class="helper animation-rev" style="--i:4">Chưa có tài khoản? <a href="#" id="toRegister">Register</a></p>
+            </form>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const container = document.getElementById('auth');
+    const box = document.getElementById('formBox');
+    const toSignin = document.getElementById('toSignin');
+    const toRegister = document.getElementById('toRegister');
+
+    function switchMode(mode){
+      box.dataset.mode = mode;
+      container.classList.remove('active');
+      void container.offsetWidth;
+      container.classList.add('active');
+    }
+
+    toSignin?.addEventListener('click', e => { e.preventDefault(); switchMode('signin'); });
+    toRegister?.addEventListener('click', e => { e.preventDefault(); switchMode('register'); });
+
+    requestAnimationFrame(()=>container.classList.add('active'));
+  </script>
+</body>
+</html>

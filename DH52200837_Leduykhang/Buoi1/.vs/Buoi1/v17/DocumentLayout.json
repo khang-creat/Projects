@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\views\\loaihanghoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\views\\loaihanghoa\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\views\\loaihanghoa\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\views\\loaihanghoa\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\models\\chitietphieudathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\models\\chitietphieudathang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\controllers\\loaihanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\controllers\\loaihanghoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\buoi1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\buoi1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\views\\nhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\views\\nhanvien\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\controllers\\nhasanxuatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\controllers\\nhasanxuatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\views\\nhasanxuat\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\views\\nhasanxuat\\them.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\views\\nhasanxuat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\views\\nhasanxuat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|c:\\code\\dh52200837_leduykhang\\buoi1\\buoi1\\models\\qlbhcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0742FCAE-6855-44E1-B769-EC8FE56446CF}|Buoi1\\Buoi1.csproj|solutionrelative:buoi1\\models\\qlbhcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Chitietphieudathang.cs",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Models\\Chitietphieudathang.cs",
+              "RelativeDocumentMoniker": "Buoi1\\Models\\Chitietphieudathang.cs",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Models\\Chitietphieudathang.cs",
+              "RelativeToolTip": "Buoi1\\Models\\Chitietphieudathang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:06:10.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Buoi1",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Buoi1.csproj",
+              "RelativeDocumentMoniker": "Buoi1\\Buoi1.csproj",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Buoi1.csproj",
+              "RelativeToolTip": "Buoi1\\Buoi1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-17T13:03:44.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\NhanVien\\Index.cshtml",
+              "RelativeDocumentMoniker": "Buoi1\\Views\\NhanVien\\Index.cshtml",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\NhanVien\\Index.cshtml",
+              "RelativeToolTip": "Buoi1\\Views\\NhanVien\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T01:54:18.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "Buoi1\\Controllers\\NhanVienController.cs",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "Buoi1\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:53:03.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "them.cshtml",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\LoaiHangHoa\\them.cshtml",
+              "RelativeDocumentMoniker": "Buoi1\\Views\\LoaiHangHoa\\them.cshtml",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\LoaiHangHoa\\them.cshtml",
+              "RelativeToolTip": "Buoi1\\Views\\LoaiHangHoa\\them.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T01:48:39.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Buoi1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Buoi1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T01:47:12.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\LoaiHangHoa\\Index.cshtml",
+              "RelativeDocumentMoniker": "Buoi1\\Views\\LoaiHangHoa\\Index.cshtml",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\LoaiHangHoa\\Index.cshtml",
+              "RelativeToolTip": "Buoi1\\Views\\LoaiHangHoa\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T01:40:19.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoaiHangHoaController.cs",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\LoaiHangHoaController.cs",
+              "RelativeDocumentMoniker": "Buoi1\\Controllers\\LoaiHangHoaController.cs",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\LoaiHangHoaController.cs",
+              "RelativeToolTip": "Buoi1\\Controllers\\LoaiHangHoaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:35:26.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "them.cshtml",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\NhaSanXuat\\them.cshtml",
+              "RelativeDocumentMoniker": "Buoi1\\Views\\NhaSanXuat\\them.cshtml",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\NhaSanXuat\\them.cshtml",
+              "RelativeToolTip": "Buoi1\\Views\\NhaSanXuat\\them.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T01:24:27.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\NhaSanXuat\\Index.cshtml",
+              "RelativeDocumentMoniker": "Buoi1\\Views\\NhaSanXuat\\Index.cshtml",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Views\\NhaSanXuat\\Index.cshtml",
+              "RelativeToolTip": "Buoi1\\Views\\NhaSanXuat\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T01:06:15.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NhaSanXuatController.cs",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\NhaSanXuatController.cs",
+              "RelativeDocumentMoniker": "Buoi1\\Controllers\\NhaSanXuatController.cs",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\NhaSanXuatController.cs",
+              "RelativeToolTip": "Buoi1\\Controllers\\NhaSanXuatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:04:15.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QLBHContext.cs",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Models\\QLBHContext.cs",
+              "RelativeDocumentMoniker": "Buoi1\\Models\\QLBHContext.cs",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Models\\QLBHContext.cs",
+              "RelativeToolTip": "Buoi1\\Models\\QLBHContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T01:03:30.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Program.cs",
+              "RelativeDocumentMoniker": "Buoi1\\Program.cs",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Program.cs",
+              "RelativeToolTip": "Buoi1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T00:55:22.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Buoi1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\code\\DH52200837_Leduykhang\\Buoi1\\Buoi1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Buoi1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T00:55:20.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

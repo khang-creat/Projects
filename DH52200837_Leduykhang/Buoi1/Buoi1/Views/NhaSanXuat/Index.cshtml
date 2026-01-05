@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Buoi1.Models.Nhasanxuat>
+@{
+	Layout = null;
+} 
+<h2>Thông tin các nhà sản xuất</h2>
+
+<p>
+	<a href="@Url.Action("them")">Thêm mới</a>
+</p>
+
+<table border="1" cellpadding="5" cellspacing="0">
+	<tr>
+		<th>Mã nhà sản xuất</th>
+		<th>Tên nhà sản xuất</th>
+		<th>Địa chỉ</th>
+	</tr>
+
+		@{
+			foreach (var item in Model)
+			{
+			<tr>
+				<td>@item.Mansx</td>
+				<td>@item.Tennsx</td>
+				<td>@item.Diachi</td>
+			</tr>
+			}
+		}
+</table>
